@@ -1,0 +1,37 @@
+:root {
+  font-family: 'Sora', 'Avenir Next', 'Segoe UI', sans-serif;
+  color-scheme: light;
+  line-height: 1.5;
+  font-weight: 400;
+  --color-bg: #f3f7f4;
+  --color-surface: #fcfefd;
+  --color-text: #17221d;
+  --color-text-muted: #47554d;
+  --color-accent: #49a06d;
+  --color-border: #d1ddd4;
+  --shadow-soft: 0 12px 24px rgba(16, 31, 23, 0.08);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at 90% -15%, #d0e9d8 0%, transparent 38%),
+    radial-gradient(circle at 5% 85%, #dcefe5 0%, transparent 40%),
+    var(--color-bg);
+  color: var(--color-text);
+}
+
+#root {
+  min-height: 100vh;
+}
